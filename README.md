@@ -50,7 +50,7 @@ cd sentiment-analyzer-service
 
 ```bash
 ./gradlew bootJar
-java -jar build/libs/sentiment-analysis-api-0.0.1-SNAPSHOT.jar
+java -jar build/libs/sentiment-analyzer-service-0.0.1-SNAPSHOT.jar
 ```
 
 ## API Документация
